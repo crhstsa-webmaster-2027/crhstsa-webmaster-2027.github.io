@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Learning Modules | Synapse AI</title>
+        <link href="style.css" rel="stylesheet" type="text/css">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    </head>
+
+    <body>
+        <div id="bkgd"></div>
+        <header></header>
+
+        <main>
+            <h1>Interactive AI Curriculum</h1>
+            <p class="center">Complete each module's interactive knowledge check below to earn Experience Points (XP) and unlock digital badges on your dashboard.</p>
+
+            <!-- Module 1 -->
+            <h2 class="subcategory" id="module-foundations">Module 1: Fundamental AI Concepts</h2>
+            <section class="resource fade-in">
+                <div class="card">
+                    <div class="text">
+                        <h3>How Large Language Models Actually Work</h3>
+                        <p>Unlike traditional software that follows rigid <code>if/then</code> rules, modern Generative AI uses <b>Machine Learning</b> and <b>Transformer Neural Networks</b> trained on billions of text examples.</p>
+                        <ul>
+                            <li><b>Tokenization:</b> AI breaks words into smaller chunks called tokens (roughly 3/4 of a word) and converts them into numerical vectors.</li>
+                            <li><b>Next-Token Prediction:</b> Models do not "know" facts the way humans do; they calculate statistical probabilities to predict the most likely next token.</li>
+                            <li><b>Training vs. Inference:</b> Training builds the model's weights over months; inference is what happens in milliseconds when you type a prompt.</li>
+                        </ul>
+
+                        <details>
+                            <summary><b>Interactive Check (+100 XP): Why do LLMs sometimes invent fake citations?</b></summary>
+                            <p>Because LLMs predict statistically plausible word patterns rather than querying a verified database—a phenomenon known as <b>hallucination</b>.</p>
+                            <button class="complete-btn" data-module="0">Claim 100 XP &amp; Unlock Foundations Badge</button>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Module 2 -->
+            <h2 class="subcategory" id="module-tools">Module 2: Practical AI Tools &amp; Techniques</h2>
+            <section class="resource fade-in">
+                <div class="card">
+                    <div class="text">
+                        <h3>The R-C-T-C Academic Prompting Framework</h3>
+                        <p>Vague prompts produce generic answers. High school students get stronger study results using the four-part <b>R-C-T-C</b> method:</p>
+                        <ul>
+                            <li><b>Role:</b> Assign a pedagogical persona (e.g., <i>"Act as an AP Biology tutor"</i>).</li>
+                            <li><b>Context:</b> Specify your grade level and topic (e.g., <i>"I am a 10th grader studying cellular respiration"</i>).</li>
+                            <li><b>Task:</b> Ask for active recall, not answers (e.g., <i>"Quiz me with 3 multiple-choice questions one at a time"</i>).</li>
+                            <li><b>Constraints:</b> Set guardrails (e.g., <i>"Do not reveal the answer until I reply, and explain why wrong choices are incorrect"</i>).</li>
+                        </ul>
+
+                        <details>
+                            <summary><b>Interactive Check (+100 XP): Try the Prompt Builder</b></summary>
+                            <label for="topic-input">Enter a school subject you are studying:</label>
+                            <input id="topic-input" type="text" placeholder="e.g., AP US History - Federalist Papers">
+                            <p id="generated-prompt"><i>Type a topic above to generate an ethical study prompt!</i></p>
+                            <button class="complete-btn" data-module="1">Claim 100 XP &amp; Unlock Strategist Badge</button>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Module 3 -->
+            <h2 class="subcategory" id="module-ethics">Module 3: Ethical AI Usage in Academics</h2>
+            <section class="resource fade-in">
+                <div class="card">
+                    <div class="text">
+                        <h3>The Traffic Light Model for Schoolwork</h3>
+                        <p>Using AI ethically means augmenting your own critical thinking rather than replacing it:</p>
+                        <ul>
+                            <li><b>Green Light (Ethical Augmentation):</b> Brainstorming essay angles, generating practice quizzes, explaining confusing textbook passages, or debugging your own code logic.</li>
+                            <li><b>Yellow Light (Verify &amp; Cite):</b> Summarizing long articles or checking grammar—always verify facts against credible sources and cite AI assistance per MLA/APA guidelines.</li>
+                            <li><b>Red Light (Academic Dishonesty):</b> Copy-pasting AI-generated essays as your own work, uploading copyrighted teacher worksheets, or entering private personal data.</li>
+                        </ul>
+
+                        <details>
+                            <summary><b>Interactive Check (+100 XP): Ethical Decision Scenario</b></summary>
+                            <p>If an AI gives you a historical statistic for a research paper, what must you do before including it?</p>
+                            <p><i>Trace the claim back to a primary or peer-reviewed source and cite that original source—never cite an LLM as a factual authority.</i></p>
+                            <button class="complete-btn" data-module="2">Claim 100 XP &amp; Unlock Ethics Badge</button>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <section class="equal-btns">
+                <a href="index.html"><button>Return to Progress Dashboard</button></a>
+            </section>
+        </main>
+
+        <script src="src/header.js"></script>
+        <script src="src/progress.js"></script>
+        <script src="src/animations.js"></script>
+    </body>
+</html>

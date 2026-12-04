@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Synapse AI | High School AI Learning Portal</title>
+        <link href="style.css" rel="stylesheet" type="text/css">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    </head>
+
+    <body>
+        <div id="bkgd"></div>
+        <header></header>
+
+        <main>
+            <h1>Synapse AI: High School Learning Portal</h1>
+            <p class="center">Demystifying Artificial Intelligence for Grades 9–12 through interactive modules, practical study tools, and academic ethics.</p>
+
+            <section class="equal-btns">
+                <a href="modules.html"><button>Start Learning Modules</button></a>
+                <a href="references.html"><button>References &amp; TSA Forms</button></a>
+            </section>
+
+            <!-- Gamification & Progress Dashboard -->
+            <h2 class="home-cats">Student Progress Dashboard</h2>
+            <section class="dashboard-card fade-in">
+                <div class="stats-row">
+                    <div class="stat-box">
+                        <h3 id="xp-display">0 XP</h3>
+                        <p class="center">Experience Points</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3 id="rank-display">AI Novice</h3>
+                        <p class="center">Current Rank</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3 id="completed-display">0 / 3</h3>
+                        <p class="center">Modules Completed</p>
+                    </div>
+                </div>
+
+                <div class="progress-wrapper">
+                    <div id="progress-fill"></div>
+                </div>
+
+                <div class="badge-row">
+                    <span class="badge" id="badge-0">Badge 1: AI Foundations</span>
+                    <span class="badge" id="badge-1">Badge 2: Prompt Strategist</span>
+                    <span class="badge" id="badge-2">Badge 3: Ethical Scholar</span>
+                </div>
+            </section>
+
+            <!-- Three Required Educational Content Modules -->
+            <h2 class="home-cats">Core Curriculum Modules</h2>
+            <section class="resources">
+                <div class="resource fade-in">
+                    <a href="modules.html#module-foundations">
+                        <div class="card">
+                            <div class="text">
+                                <h3>Module 1: Fundamental AI Concepts</h3>
+                                <p>Understand how machine learning, neural networks, and large language models predict patterns using tokens and training data rather than human reasoning.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="resource fade-in">
+                    <a href="modules.html#module-tools">
+                        <div class="card">
+                            <div class="text">
+                                <h3>Module 2: Practical AI Tools &amp; Techniques</h3>
+                                <p>Master structured prompting frameworks (Role, Context, Task, Constraints) to turn AI into a personalized Socratic tutor, flashcards generator, and study partner.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="resource fade-in">
+                    <a href="modules.html#module-ethics">
+                        <div class="card">
+                            <div class="text">
+                                <h3>Module 3: Ethical AI Usage in Academics</h3>
+                                <p>Learn how to avoid hallucinations, verify primary sources, protect student data privacy, and follow academic integrity rules without plagiarizing.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <script src="src/header.js"></script>
+        <script src="src/progress.js"></script>
+        <script src="src/animations.js"></script>
+    </body>
+</html>
